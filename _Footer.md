@@ -1,4 +1,4 @@
-# Members
+<img src="https://user-images.githubusercontent.com/105324216/205164847-ea77425b-b446-41bc-9e34-f9bf899a25bd.png" width="40">
 
 [Ahmed Dannaoui](https://github.com/ahmed7599)
 * Team Lead
@@ -13,4 +13,4 @@
 
 [Tahmid Faiz](https://github.com/tahmidfaiz)
 
-<img src="https://user-images.githubusercontent.com/105324216/205164847-ea77425b-b446-41bc-9e34-f9bf899a25bd.png" width="40"> **© Levin Ltd. 2022**
+**© Levin Ltd. 2022**
