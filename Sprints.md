@@ -1,4 +1,4 @@
-# Sprint 1 ::: 10/ 02/ 22
+# Sprint 1 ::: 10/ 04/ 22
 * [FR1: Login](https://github.com/WSU-4110/Levin/issues/1)
 * [FR2: Signup](https://github.com/WSU-4110/Levin/issues/2)
 * [NFR4: Google Chrome Only](https://github.com/WSU-4110/Levin/issues/18)
