@@ -1,4 +1,4 @@
-# Proposal
+# Levin Proposal
 
 ## Context 
     I had a business idea in May of this year, and for this idea to succeed,
