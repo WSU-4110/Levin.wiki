@@ -1,6 +1,3 @@
-
-***
-
 # Members
 
 [Ahmed Dannaoui](https://github.com/ahmed7599)
