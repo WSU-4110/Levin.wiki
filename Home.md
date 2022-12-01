@@ -63,5 +63,3 @@
     website will primarily be frontend, and I plan for the user interface to
     be understood by anyone looking to build a sitemap. The backend will be
     small because the database only needs to save user information.
-
-
