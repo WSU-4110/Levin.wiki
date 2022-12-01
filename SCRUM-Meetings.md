@@ -1,4 +1,4 @@
-# 09/ 13/ 2022 ::: Time N/A
+# 09/ 13/ 2022 ::: N/A
 * Levin presentation 1 final prep
 
 # 09/ 20/ 2022 ::: 7 pm - 8 pm
