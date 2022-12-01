@@ -1,13 +1,16 @@
-# 9/20/2022 7:05 - 8:00 PM
-* Levin mock-up
+# September 13th, 2022 ::: Time N/A
+* Levin presentation 1 final prep
+
+# September 20th, 2022 ::: 7 pm - 8 pm
+* Levin mockup
 * Plan for sprint 1
-* Team lead will push react app
-* create dev branches for each member
-* Use vs-code for front-end
-* Use intellij for back-end
-* Use react and spring framework
-# 9/29/2022 7:15 - 9:00 PM
-* Talk about likes/dislikes of UI
-* discuss whats to be completed by sprint 1
-* Assign tasks for sprint 1
-* push/pull changes to merge_branch
+* React and Spring boot will be used as the framework
+* Visual Studio Code (VS Code) will be used for front-end
+* IntelliJ, pgAdmin, and PostgreSQL will be used for back-end
+* Ahmed will create all necessary branches
+* Ahmed will create and prepare VS Code before pushing it to the main branch
+
+# September 29th, 2022 ::: 7 pm - 9 pm
+* Discussed the likes and dislikes of the user interface
+* Discuss which issues need to be completed by Sprint 1
+* Assign issues to each group member for Sprint 1
