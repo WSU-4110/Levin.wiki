@@ -23,10 +23,13 @@
 * Assign issues to each group member for Sprint 2
 
 # 10/ 18/ 2022 ::: 7 pm - 8 pm
-* 
+* Updated issues that will be worked on the frontend and backend
+* Came up with a schedule for the upcoming sprint deadline
 
 # 10/ 25/ 2022 ::: 7 pm - 8 pm
-* 
+* Discussed what issues were worked on the past week
+* Reorganized the order in which issues need to be completed before the deadline
+* Researched topics that might help us with projects' current and future issues
 
 # 11/ 01/ 2022 ::: N/A
 * Levin Sprint 2 (presentation 3) final prep
