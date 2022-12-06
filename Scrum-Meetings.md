@@ -14,6 +14,7 @@
 * Discussed the likes and dislikes of the user interface
 * Discuss which issues need to be completed by Sprint 1
 * Assign issues to each group member for Sprint 1
+* Review Commits
 
 # 10/ 04/ 2022 ::: N/A
 * Levin Sprint 1 (presentation 2) final prep
@@ -25,11 +26,13 @@
 # 10/ 18/ 2022 ::: 7 pm - 8 pm
 * Updated issues that will be worked on the frontend and backend
 * Came up with a schedule for the upcoming sprint deadline
+* Review Commits
 
 # 10/ 25/ 2022 ::: 7 pm - 8 pm
 * Discussed what issues were worked on the past week
 * Reorganized the order in which issues need to be completed before the deadline
 * Researched topics that might help us with projects' current and future issues
+* Review Commits
 
 # 11/ 01/ 2022 ::: N/A
 * Levin Sprint 2 (presentation 3) final prep
@@ -42,6 +45,7 @@
 * Discuss how we will meet the requirements for the project from the syllabus
 * Found links to help mold the Konva.js library to our needs
 * Reassign issues to each group member for Sprint 3
+* Review Commits
 
 # 12/ 06/ 2022 ::: N/A
 * Levin Sprint 3 (presentation 4) final prep
