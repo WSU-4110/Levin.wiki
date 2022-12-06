@@ -20,6 +20,7 @@
 * Levin Sprint 1 (presentation 2) final prep
 
 # 10/ 11/ 2022 ::: 7 pm - 8 pm
+**Sprint 1 Retrospective**
 * Discuss which issues need to be completed by Sprint 2
 * Assign issues to each group member for Sprint 2
 
@@ -38,6 +39,7 @@
 * Levin Sprint 2 (presentation 3) final prep
 
 # 11/ 8/ 2022 ::: 7 pm - 8 pm
+**Sprint 2 Retrospective**
 * Discuss which issues need to be completed by Sprint 3
 * Assign issues to each group member for Sprint 3
 
@@ -49,3 +51,6 @@
 
 # 12/ 06/ 2022 ::: N/A
 * Levin Sprint 3 (presentation 4) final prep
+
+# 12/ 08/ 2022 ::: N/A
+**Sprint 3 Retrospective**
