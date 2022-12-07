@@ -53,8 +53,10 @@
 * Reassign issues to each group member for Sprint 3
 * Review Commits
 
-# 12/ 06/ 2022 ::: N/A
+# 12/ 06/ 2022 ::: 6 pm - 7:30 pm
 * Levin Sprint 3 (presentation 4) final prep
 
 # 12/ 08/ 2022 ::: N/A
 **Sprint 3 Retrospective**
+* Discuss which issues need to be completed by Sprint 4
+* Assign issues to each group member for Sprint 4
