@@ -1,3 +1,3 @@
-<img src="https://user-images.githubusercontent.com/105324216/205164847-ea77425b-b446-41bc-9e34-f9bf899a25bd.png" width="100">
+<img src="https://github.com/WSU-4110/Levin/blob/6a30cf53cef6ce31c5f5b5ca3c626b1d586e42d8/public/Logo.png" width="100">
 
 ### © Levin Ltd. 2022
