@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/105324216/205164847-ea77425b-b446-41bc-9e34-f9bf899a25bd.png" width="200">
+<img src="https://github.com/WSU-4110/Levin/blob/15afa53f27f6bbcaa34345f40f09e24e8071c259/src/Components/Styling/Images/Logo.png" width="200">
 
 # Levin Proposal
 
