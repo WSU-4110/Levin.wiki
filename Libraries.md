@@ -2,23 +2,28 @@
     <img src="https://github.com/WSU-4110/Levin/blob/6a30cf53cef6ce31c5f5b5ca3c626b1d586e42d8/public/Logo.png" width="60%">
 </p>
 
-# React
-
-    npm install react-scripts --save
-    npm install react-router-dom --save
-
 # Libraries
 
-### [Framer Motion](https://www.framer.com/docs/)
-    npm install framer-motion --save
+### [React](https://reactjs.org/)
 
-### [EmailJS](https://www.emailjs.com/docs/)
-
-    npm install @emailjs/browser --save
+    npm install --save react-scripts
+    npm install --save react-router-dom
 
 ### [Konva](https://konvajs.org/docs/index.html)
 
-    npm install react-konva konva --save
+    npm install --save react-konva konva
+
+### [Konva Utils](https://www.npmjs.com/package/react-konva-utils?activeTab=readme)
+
+    npm install --save react-konva-utils
+
+### [Framer Motion](https://www.framer.com/docs/)
+
+    npm install --save framer-motion
+
+### [EmailJS](https://www.emailjs.com/docs/)
+
+    npm install --save @emailjs/browser
 
 ### [Jest](https://jestjs.io/docs/getting-started)
 
@@ -26,11 +31,13 @@
 
 # Icons
 
-### [React Icons](https://react-icons.github.io/react-icons/)
+### [Material UI](https://mui.com/material-ui/material-icons/)
 
-    npm install react-icons --save
+    npm install --save @mui/icons-material @mui/material @emotion/styled @emotion/react
 
 ### [Font Awesome](https://fontawesome.com/docs)
+
+    npm install --save @fortawesome/fontawesome-svg-core
 
     npm install --save @fortawesome/free-brands-svg-icons
 
@@ -38,10 +45,10 @@
 
     npm install --save @fortawesome/free-solid-svg-icons
 
+### [React Icons](https://react-icons.github.io/react-icons/)
+
+    npm install --save react-icons
+
 ### [Box Icons](https://boxicons.com/)
 
-    npm install boxicons --save
-
-### [Material UI](https://mui.com/material-ui/material-icons/)
-
-    npm install @mui/icons-material @mui/material @emotion/styled @emotion/react --save
+    npm install --save boxicons
