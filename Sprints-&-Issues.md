@@ -26,7 +26,7 @@
 * [FR14: Download Sitemap](https://github.com/WSU-4110/Levin/issues/10)
 * [FR16: Shortcut Keys](https://github.com/WSU-4110/Levin/issues/21)
 
-# Sprint 4 ::: 12/ 12/ 22
+# Sprint 4 ::: 12/ 11/ 22
 * [FR4: Tutorial](https://github.com/WSU-4110/Levin/issues/4)
 
 # Issues with no milestones ::: N/A
